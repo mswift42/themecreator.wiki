@@ -13,3 +13,15 @@ Reykjavik Theme, Atom:
 
 Reykjavik Theme, Sublime Text:
 ![Screenshot](https://github.com/mswift42/themecreator/raw/master/screenshots/tc1reykjaviksublime.png)
+
+white-sand Theme, Emacs:
+![Screenshot](https://github.com/mswift42/themecreator/raw/master/screenshots/tc1whitesandemacs.png)
+
+white-sand Theme, IntelliJ:
+![Screenshot](https://github.com/mswift42/themecreator/raw/master/screenshots/tc1whitesandintelli.png)
+
+white-sand Theme, Atom:
+![Screenshot](https://github.com/mswift42/themecreator/raw/master/screenshots/tc1whitesandatom.png)
+
+white-sand Theme, Visual Studio Code:
+![Screenshot](https://github.com/mswift42/themecreator/raw/master/screenshots/tc1whitesandvscode.png)
