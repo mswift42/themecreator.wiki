@@ -31,3 +31,6 @@ white-sand Theme, Visual Studio Code:
 
 white-sand Theme, Neovim:
 ![Screenshot](https://github.com/mswift42/themecreator/raw/master/screenshots/tc1whitesandneovim.png)
+
+reykjavik, white-sand Theme, Gnome Terminal:
+![Screenshot](https://github.com/mswift42/themecreator/raw/master/screenshots/tc1gnome-terminal.png)
